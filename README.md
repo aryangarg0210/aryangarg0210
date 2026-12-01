@@ -88,10 +88,8 @@ developer:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aryangarg0210&bg_color=0D1117&color=3ECF8E&line=3ECF8E&point=FFFFFF&area=true&hide_border=true" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryangarg0210&theme=github_dark">
+    <img alt="Aryan's GitHub Contribution Graph" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryangarg0210&theme=default" width="100%" />
+  </picture>
 </p>
-
-<div align="center">
-  <br />
-  <img src="https://visitcount.itsvg.in/api?id=aryangarg0210&icon=0&color=2" alt="Visitor Count" />
-</div>
