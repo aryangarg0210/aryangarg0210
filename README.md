@@ -9,7 +9,7 @@
 <img align="right" alt="Aryan" width="300" src="docs/avatar_3d.png" />
 
 - 🧑🏻‍💻 I’m currently learning **Rust Systems** and **Consensus Algorithms**
-- 💻 I’m currently working on [**learnbuddy**](https://github.com/aryangarg0210/learnbuddy) and [**dsa-algo-rust**](https://github.com/aryangarg0210/dsa-algo-rust)
+- 💻 I’m currently working on [**Vorpal**](https://github.com/aryangarg0210/vorpal).
 - 🤝🏻 I’m open to collaborating on projects involving **High-Performance Backends**, **Full-Stack Web Apps**, **Linux Tools**, **Rust/C++ Scripts**, **Distributed Systems** etc.
 - 📫 Reach me at : **<workwitharyangarg0@gmail.com>**
 - 📱 Connect with me : **[LinkedIn](https://linkedin.com/in/aryan-garg-ab9900272)**
