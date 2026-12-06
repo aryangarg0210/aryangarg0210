@@ -11,8 +11,8 @@
 - 🧑🏻‍💻 I’m currently learning **Rust Systems** and **Consensus Algorithms**
 - 💻 I’m currently working on [**Vorpal**](https://github.com/aryangarg0210/vorpal).
 - 🤝🏻 I’m open to collaborating on projects involving **High-Performance Backends**, **Full-Stack Web Apps**, **Linux Tools**, **Rust/C++ Scripts**, **Distributed Systems** etc.
-- 📫 Reach me at : **<workwitharyangarg0@gmail.com>**
-- 📱 Connect with me : **[LinkedIn](https://linkedin.com/in/aryan-garg-ab9900272)**
+- 📫 Reach me at : **<coder.aryangarg@gmail.com>**
+- 📱 Connect with me : **[LinkedIn](https://linkedin.com/in/aryangarg0210)**
 
 <h3 align="left">🤙🏻 Connect with me:</h3>
 <p align="left">
